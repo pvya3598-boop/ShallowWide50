@@ -1,0 +1,8 @@
+39fc1b7e530c551139bce6f8da72d8d04ec9979e33e7abb297010f86bb465ddb  core.py
+685f134841eb483577fc97a3b934cc327d0582035f82fc4a32424bc7034b9368  train.py
+9ec43f634cd10d269543ec2b523434d193a1040d28d74b80d6c25bb84a4272a9  notebooks/r13-01-data-1b-cpu.ipynb
+11c26235a36d00491ff3e823dcc061247645d2ceba0c2ea63eb669f8491c1dd1  notebooks/r13-03-sft-data-cpu.ipynb
+9c035d23fec084edd065328094eeda0cd9cfc04a7352d15ea061a109322ec69a  notebooks/r13-04-shallow-pretrain-gpu.ipynb
+52770f59969f2c71d8589bd43b9e0200fd7b3bc093a4c48ba8d1bcdcc78359b4  notebooks/r13-05-shallow-sft-gpu.ipynb
+189a435bde18f27b8c029d3e630c3ff5276fafca386eb9c492d3a40e6c13407c  notebooks/r14-01-dense50-matched-gpu.ipynb
+71b2025b9781e207368ebf796c9c29a3a5b4be299be31efc329a23aac71ef1a1  notebooks/r14-02-dense50-sft-gpu.ipynb
